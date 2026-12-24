@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "muse",
+  "creator": {
+    "name": "User (Muse)",
+    "url": "https://github.com/lgbot0517/jinn-live2d-pack"
+  },
+  "order": 1,
+  "accent": "#E86FA0",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "User-owned custom character artwork",
+  "i18n": {
+    "zh-CN": {
+      "name": "Muse",
+      "studioTitle": "Muse Workbench",
+      "tagline": "自定义角色 · 30 件",
+      "featureHint": "粉发制服：发光发箍、长发物理摆动、眨眼、口型同步与星星眼",
+      "keywords": "Muse muse 粉发 制服 workbench"
+    },
+    "zh-TW": {
+      "name": "Muse",
+      "studioTitle": "Muse Workbench",
+      "tagline": "自訂角色 · 30 件",
+      "featureHint": "粉髮制服：發光髮箍、長髮物理擺動、眨眼、口型同步與星星眼",
+      "keywords": "Muse muse 粉髮 制服 workbench"
+    },
+    "en": {
+      "name": "Muse",
+      "studioTitle": "Muse Workbench",
+      "tagline": "Custom · 30 Parts",
+      "featureHint": "Pink-haired Uniform: LED headband, flowing hair physics, blinking, lip sync and starry eyes",
+      "keywords": "Muse muse pink hair uniform workbench"
+    },
+    "ja": {
+      "name": "Muse",
+      "studioTitle": "Muse Workbench",
+      "tagline": "カスタム · 30パーツ",
+      "featureHint": "ピンク髪の制服：光るカチューシャ・長い髪の揺れ・まばたき・リップシンク・星目",
+      "keywords": "Muse muse ピンク髪 制服 workbench"
+    },
+    "ko": {
+      "name": "Muse",
+      "studioTitle": "Muse Workbench",
+      "tagline": "커스텀 · 30파츠",
+      "featureHint": "핑크 헤어 제복: LED 헤어밴드, 긴 머리 물리, 눈 깜빡임, 립싱크, 별눈",
+      "keywords": "Muse muse 핑크 헤어 제복 workbench"
+    }
+  }
+}
