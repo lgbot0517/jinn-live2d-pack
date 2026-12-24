@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "jinn",
+  "creator": {
+    "name": "Jinn — Ivory Protocol",
+    "url": "https://github.com/lgbot0517/jinn-live2d-pack"
+  },
+  "order": 2,
+  "accent": "#FF2D92",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "User-owned custom character artwork",
+  "i18n": {
+    "zh-CN": {
+      "name": "Jinn",
+      "studioTitle": "Crimson Executive — Ivory Protocol",
+      "tagline": "自定义角色 · 31 件",
+      "featureHint": "粉发红瞳象牙协议制服：狐纹发光耳机、长发物理摆动、眨眼、口型同步与星星眼",
+      "keywords": "Jinn jinn ivory protocol crimson executive 粉发 红瞳 狐纹耳机"
+    },
+    "zh-TW": {
+      "name": "Jinn",
+      "studioTitle": "Crimson Executive — Ivory Protocol",
+      "tagline": "自訂角色 · 31 件",
+      "featureHint": "粉髮紅瞳象牙協議制服：狐紋發光耳機、長髮物理擺動、眨眼、口型同步與星星眼",
+      "keywords": "Jinn jinn ivory protocol crimson executive 粉髮 紅瞳 狐紋耳機"
+    },
+    "en": {
+      "name": "Jinn",
+      "studioTitle": "Crimson Executive — Ivory Protocol",
+      "tagline": "Ivory Protocol · 31 Parts",
+      "featureHint": "Pastel-pink hair, crimson eyes, glowing fox headphones, flowing hair physics, blinking, lip sync and starry eyes",
+      "keywords": "Jinn jinn ivory protocol crimson executive pink hair fox headphones"
+    },
+    "ja": {
+      "name": "Jinn",
+      "studioTitle": "Crimson Executive — Ivory Protocol",
+      "tagline": "アイボリープロトコル · 31パーツ",
+      "featureHint": "ピンク髪・紅瞳・光る狐ヘッドホン：長い髪の揺れ・まばたき・リップシンク・星目",
+      "keywords": "Jinn jinn ivory protocol crimson executive ピンク髪 狐ヘッドホン"
+    },
+    "ko": {
+      "name": "Jinn",
+      "studioTitle": "Crimson Executive — Ivory Protocol",
+      "tagline": "아이보리 프로토콜 · 31파츠",
+      "featureHint": "핑크 헤어·적안·여우 LED 헤드폰: 긴 머리 물리, 눈 깜빡임, 립싱크, 별눈",
+      "keywords": "Jinn jinn ivory protocol crimson executive 핑크 헤어 여우 헤드폰"
+    }
+  }
+}
