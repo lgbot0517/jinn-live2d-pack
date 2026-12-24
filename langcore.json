@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "name": "Jinn & Muse Live2D Pack",
+  "description": "Jinn — Ivory Protocol (31 layers) and Muse (30 layers) for LangCore Live2D Studio.",
+  "author": "lgbot0517",
+  "license": "Custom (see each character's LICENSE.md)",
+  "characters": [
+    {
+      "pack": "characters/jinn/pack.json"
+    },
+    {
+      "pack": "characters/muse/pack.json"
+    }
+  ]
+}
